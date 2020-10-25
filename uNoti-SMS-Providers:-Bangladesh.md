@@ -385,7 +385,6 @@ export const getSslWirelessSMSProvider = ({
 ```ts
 import fetch from 'node-fetch'
 import type { NotiProvider } from 'unoti'
-import type { SMSParams } from '../index'
 
 type SMSPlusSSLWirelessResponse = {
   status: 'SUCCESS' | 'FAILED'
